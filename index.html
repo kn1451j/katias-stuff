@@ -81,7 +81,7 @@
 
     .header-columns {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr);
       align-items: stretch;
       gap: 30px;
     }
@@ -303,48 +303,6 @@
     .subspace-btn:hover {
       background-color: #ffffff;
       color: #3f3f3f;
-    }
-
-    header .substack-column {
-      display: grid;
-      grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
-      align-items: center;
-      min-height: 160px;
-      padding-left: 28px;
-      border-left: 1px solid rgba(255, 255, 255, 0.8);
-      text-align: center;
-    }
-
-    header .substack-intro {
-      grid-row: 2;
-      margin: 0;
-      font-size: 1em;
-      font-style: italic;
-      line-height: 1.45;
-    }
-
-    .substack-update {
-      font-style: normal;
-    }
-
-    .substack-link {
-      display: inline-block;
-      grid-row: 4;
-      justify-self: center;
-      padding: 4px 12px;
-      border: 2px solid #ffffff;
-      border-radius: 25px;
-      background-color: transparent;
-      color: #ffffff;
-      font-size: 1.1em;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.3s ease;
-    }
-
-    .substack-link:hover {
-      background-color: #ffffff;
-      color: #1e3a8a;
     }
 
     /* .subspace-open controls whether the panel is laid out; .subspace-on controls
@@ -886,7 +844,6 @@
       footer,
       .section,
       .subspace-btn,
-      .substack-link,
       .entry > summary {
         transition: none;
       }
@@ -969,12 +926,6 @@
       .header-columns {
         grid-template-columns: 1fr;
         gap: 18px;
-      }
-
-      header .substack-column {
-        padding: 18px 0 0;
-        border-top: 1px solid rgba(255, 255, 255, 0.8);
-        border-left: 0;
       }
 
       .header-spin-b {
@@ -1098,10 +1049,6 @@
         <div class="header-primary">
           <h1>Katia's Project Blog</h1>
           <p>A record of my favorite projects I've worked on</p>
-        </div>
-        <div class="substack-column">
-          <p class="substack-intro"><span class="substack-update">November 2026 update:</span> I'm currently focused on exploring writing in philosophy and art through mathematical bases and developing journalistic writing.</p>
-          <a href="https://substack.com/@katiawantstoplay" target="_blank" class="substack-link">click for writing blog</a>
         </div>
       </div>
       <div class="subspace-btn-slot">
@@ -2341,8 +2288,7 @@
   <footer>
     <p>
       <a href="https://www.linkedin.com/in/katerina-nikiforova-240881229/" target="_blank">LinkedIn</a> |
-      <a href="https://github.com/kn1451j" target="_blank">GitHub</a> |
-      <a href="https://substack.com/@katiawantstoplay" target="_blank">Substack</a>
+      <a href="https://github.com/kn1451j" target="_blank">GitHub</a>
     </p>
   </footer>
 
